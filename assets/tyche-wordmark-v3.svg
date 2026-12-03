@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 64" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Tyche</title>
+  <desc id="desc">The Tyche wordmark: an open ring and a separate coral point beside the name.</desc>
+  <path d="M40.98 20.73A15.2 15.2 0 1 1 23.02 20.73" stroke="#1B2428" stroke-width="6.4" stroke-linecap="round"/>
+  <circle cx="32" cy="17.8" r="4" fill="#EF5A45"/>
+  <text x="76" y="45" fill="#1B2428" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.8">Tyche</text>
+</svg>
